@@ -21,17 +21,24 @@ Size Capsule sits in the menu bar as a compact capsule such as `0.7MB` or `24MB`
 
 ## Install
 
-- macOS 13 or later
+Requires macOS 13 or later.
 
-Download the latest `Size-Capsule-*.dmg` from [Releases](https://github.com/hboyboy3277/size-capsule/releases), open it, and drag `Size Capsule.app` into `Applications`.
+1. Download the latest `Size-Capsule-*.dmg` from [Releases](https://github.com/hboyboy3277/size-capsule/releases).
+2. Open the DMG.
+3. Drag `Size Capsule.app` into `Applications`, then open it.
 
-The release build does not require Xcode or command line tools.
+No Xcode or command line tools are needed to install the app.
 
 > Size Capsule needs macOS Automation permission to read Finder's current selection. If macOS asks for Finder access, allow it. The first releases are not notarized yet; if macOS blocks the app, right-click `Size Capsule.app`, choose `Open`, then confirm once.
 
 ## Development
 
-Requirements:
+Most people can ignore this section. It is only for building the app from source.
+
+<details>
+<summary>Build from source</summary>
+
+Developer requirements:
 
 - macOS 13 or later
 - Xcode command line tools
@@ -71,6 +78,8 @@ Clean build output:
 ```sh
 make clean
 ```
+
+</details>
 
 ## Roadmap
 
